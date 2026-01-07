@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TVK-Register</title>
+    <link rel="shortcut icon" href="/Website/image/TVK logo.webp" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body class="bg-warning">
+    <nav class="navbar navbar-dark bg-danger">
+        <div class="container-fluid">
+            <a class="navbar-brand">TVK</a>
+            <a href="/ADMIN/index.html" class="btn btn-outline-light">LOGIN</a>
+        </div>
+    </nav>
+    <div class="row justify-content-center bg-secondary text-white">
+        <div class="col-6">
+            <h1 class="text-center">REGISTRATION FORM</h1>
+            <form action="/ADMIN/dashboard.html">
+                <div class="mb-3">
+                    <label for="name" class="form-lable">USERNAME : </label>
+                    <input type="text" id="name" name="name" class="form-control" placeholder="Enter Your Name" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-lable">PASSWORD : </label>
+                    <input type="password" id="password" class="form-control" name="password" placeholder="Enter Your Password" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="dob" class="form-lable">DATE OF BIRTH : </label>
+                    <input type="date" id="dob" name="dob" class="form-control" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="age" class="form-lable">Age : </label>
+                    <input type="number" name="age" placeholder="Enter Your Age" id="age" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label for="phone" class="form-lable">Phone Number : </label>
+                    <input type="tel" name="phone" placeholder="Enter Your Phone number" id="phone" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label for="gender" class="form-lable">Gender : </label>
+                    <input type="radio" name="gender" class="form-check-input" value="male" id="male" required />Male
+                    <input type="radio" name="gender" class="form-check-input" value="female" id="female" required />Female
+                </div>
+                <div class="mb-3">
+                    <label for="18+" class="form-lable">Are You Major : </label>
+                    <input type="checkbox" name="18+" class="form-check-input" id="18+" required>
+                </div>
+                <div class="mb-3">
+                    <label for="address" class="form-lable">Address : </label>
+                    <textarea name="address" id="address" class="form-control" placeholder="Enter Your Address"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="applicable distance" class="form-lable">Distance Apart To TVK Office : </label>
+                    <input type="range" name="distance" class="form-control" id="distance" min="0" max="100" required>
+                </div>
+                <div class="mb-3">
+                    <label for="district" class="form-lable">Where Do You live : </label>
+                    <select name ="district" class="form-control" id="district" required>
+                        <option value="">--Select Your District--</option>
+                        <option value="Erode">ERODE</option>
+                        <option value="Selam">SELAM</option>
+                        <option value="Madhurai">MADHURAI</option>
+                        <option value="Theni">THENI</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-lable">EMAIL : </label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="Enter Your Email" required/>
+                </div>
+                <div class="mb-3">
+                    <label for="verify" class="form-lable">Verification Code : </label>
+                    <input type="number" id="verify" name="verify" class="form-control" placeholder="Enter Your Code" required/>
+                </div>
+                <div >
+                    <center>
+                    <button type="submit" class="btn btn-dark">Register</button>
+                    </center>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
